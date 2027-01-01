@@ -71,12 +71,12 @@
 &nbsp;&nbsp;&nbsp;
 [![X](https://img.shields.io/badge/Twitter-09090B?style=for-the-badge&logo=x&logoColor=white&labelColor=18181B)](https://x.com/prajwallkurs)
 &nbsp;&nbsp;&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-09090B?style=for-the-badge&logo=instagram&logoColor=F59E0B&labelColor=18181B)](https://www.instagram.com/prajwallkurs/)
+<!-- [![Instagram](https://img.shields.io/badge/Instagram-09090B?style=for-the-badge&logo=instagram&logoColor=F59E0B&labelColor=18181B)](https://www.instagram.com/prajwallkurs/) -->
 
 </div>
 
 <br>
 
 <div align="center">
-<small style="color: #6B7280; font-family: 'Courier New', Courier, monospace;"> SYSTEM STATUS: OPERATIONAL &middot; © 2026 PRAJWAL L K URS. ALL RIGHTS RESERVED.</small>
+<small style="color: #6B7280; font-family: 'Courier New', Courier, monospace;"> SYSTEM STATUS: OPERATIONAL &middot; © 2027 PRAJWAL L K URS. ALL RIGHTS RESERVED.</small>
 </div>
